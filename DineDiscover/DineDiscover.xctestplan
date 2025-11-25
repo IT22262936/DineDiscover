@@ -1,0 +1,37 @@
+{
+  "configurations" : [
+    {
+      "id" : "345D9D6A-A59B-4AE6-992D-9DA131DEBD37",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:DineDiscover.xcodeproj",
+      "identifier" : "3FE8861B2EC882BC00266904",
+      "name" : "DineDiscover"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:DineDiscover.xcodeproj",
+        "identifier" : "3FE886282EC882BD00266904",
+        "name" : "DineDiscoverTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:DineDiscover.xcodeproj",
+        "identifier" : "3FE886322EC882BD00266904",
+        "name" : "DineDiscoverUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
